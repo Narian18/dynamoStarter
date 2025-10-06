@@ -1,0 +1,15 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    ports:
+      - 8000:8000
+    volumes:
+      - ./backend:/src
+    command: fastapi dev app.py --host 0.0.0.0 --reload
+
+  db:
+    image: amazon/dynamodb-local
+    ports:
+      - 8888:8000
+  

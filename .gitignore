@@ -1,0 +1,8 @@
+venv/
+.venv/
+.idea/
+.vscode/
+*.swp
+__pycache__/
+pytest_cache/
+.env
